@@ -1,0 +1,39 @@
+:root{
+  --max: 250;
+  --radius: 18px;
+  --bg: #fff;
+  --border: #222;
+  --accent: #e44;
+}
+*{box-sizing:border-box}
+body{font-family:Segoe UI,Roboto,Helvetica,Arial,sans-serif;background:#f7f7f7;color:#111;padding:32px}
+.container{max-width:720px;margin:0 auto}
+h1{font-weight:600;margin:0 0 18px}
+.textarea-wrap{position:relative}
+textarea{
+  width:100%;
+  resize:vertical;
+  padding:22px 18px;
+  border-radius:var(--radius);
+  border:2px solid var(--border);
+  background:var(--bg);
+  font-size:16px;
+  line-height:1.4;
+  min-height:120px;
+  outline:none;
+  transition:box-shadow .12s ease, border-color .12s ease;
+}
+textarea:focus{box-shadow:0 4px 12px rgba(0,0,0,.06)}
+.counter{
+  position:absolute;
+  right:14px;
+  bottom:10px;
+  background:transparent;
+  padding:4px 6px;
+  font-size:13px;
+  color:#333;
+}
+.textarea-wrap.limit-reached textarea{border-color:var(--accent);}
+.textarea-wrap.limit-reached .counter{color:var(--accent);font-weight:600}
+.hint{margin-top:12px;color:#666;font-size:14px}
+.sr-only{position:absolute!important;clip:rect(1px,1px,1px,1px);padding:0;border:0;height:1px;width:1px;overflow:hidden}

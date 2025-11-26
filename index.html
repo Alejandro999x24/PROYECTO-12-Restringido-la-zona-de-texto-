@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Proyecto 12 - Contador de caracteres</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Write your Message</h1>
+
+      <label for="message" class="sr-only">Escribe tu mensaje</label>
+      <div class="textarea-wrap" id="wrap">
+        <textarea id="message" name="message" placeholder="Start typing ..." rows="6" aria-describedby="counter" maxlength="250"></textarea>
+        <div id="counter" class="counter" aria-live="polite">0 / 250</div>
+      </div>
+
+      <p class="hint">Al alcanzar el límite máximo (250), no se podrá introducir más texto y el borde se pondrá rojo.</p>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
